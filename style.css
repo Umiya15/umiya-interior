@@ -719,3 +719,41 @@ header {
     }
 
 }
+
+/* FINAL MOBILE FULL IMAGE FIX */
+
+@media screen and (max-width: 768px) {
+
+    #residential-gallery,
+    #kitchen-gallery {
+        width: 100% !important;
+        height: auto !important;
+        padding: 25px 15px !important;
+        overflow: visible !important;
+    }
+
+    #residential-gallery .gallery-item,
+    #kitchen-gallery .gallery-item {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        margin: 0 auto 18px !important;
+        padding: 0 !important;
+    }
+
+    #residential-gallery .gallery-item img,
+    #kitchen-gallery .gallery-item img {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+        transform: none !important;
+        border-radius: 12px;
+    }
+}
