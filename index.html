@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Umiya Interior</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+    <a href="#home">
+        <img src="./Logo.png" alt="Umiya Interior">
+    </a>
+</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">WELCOME TO UMIYA INTERIOR</p>
+
+            <h1>
+                Design Your Dream
+                <span>Living Space</span>
+            </h1>
+
+            <p>
+                We create beautiful, elegant and functional
+                interiors that make your home special.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore Our Projects
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <div class="about-text">
+
+            <p class="about-subtitle">WHO WE ARE</p>
+
+            <h2>
+                Creating Beautiful
+                <span>Spaces, Inspiring Lives</span>
+            </h2>
+
+            <h3 class="established">ESTABLISHED IN 2020</h3>
+
+            <p>
+                Welcome to Umiya Interior!
+
+                Established in 2020, Umiya Interior is dedicated
+                to transforming ordinary spaces into beautiful,
+                elegant and functional interiors.
+
+                We specialize in residential interiors,
+                commercial interiors and modular kitchens.
+
+                With a passion for creativity, quality and
+                thoughtful design, we aim to turn your dream
+                spaces into beautiful realities.
+
+                Your Space, Our Creativity!
+            </p>
+
+            <a href="#contact" class="btn">
+                Let's Talk
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+    
+
+<section class="services" id="services">
+    <p class="service-subtitle">WHAT WE OFFER</p>
+    <h2>Our Professional Services</h2>
+    <p class="service-intro">
+        We provide complete interior and construction solutions
+        to make your dream space beautiful and functional.
+    </p>
+
+    <div class="service-list">
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+            <h3>Residential Interior</h3>
+            <p>Beautiful and comfortable interior designs for your home.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+            <h3>Commercial Interior</h3>
+            <p>Professional interior solutions for offices and businesses.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+            <h3>Modular Kitchen</h3>
+            <p>Modern, stylish and functional modular kitchen designs.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-cube"></i></div>
+            <h3>Space Planning & 3D</h3>
+            <p>Smart space planning and realistic 3D design concepts.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>Colour & Material Styling</h3>
+            <p>Perfect colour combinations and material selections.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+            <h3>Turnkey Projects</h3>
+            <p>Complete project execution from planning to finishing.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+            <h3>Furniture Work</h3>
+            <p>Custom furniture solutions with modern designs.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>Interior Design</h3>
+            <p>Creative and elegant interior design solutions.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-trowel-bricks"></i></div>
+            <h3>Civil Work</h3>
+            <p>Reliable civil construction and renovation work.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Gypsum Ceiling & POP Work</h3>
+            <p>Stylish false ceiling and POP finishing solutions.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Electric Work</h3>
+            <p>Safe and efficient electrical installation solutions.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- OUR PROJECTS SECTION -->
+
+<section class="projects" id="projects">
+    <p class="project-subtitle">OUR WORK</p>
+    <h2>Our Projects</h2>
+    <p class="project-intro">
+        We create beautiful and functional spaces with creativity,
+        quality and attention to every detail.
+    </p>
+
+    <div class="project-list">
+
+<div class="project-card"
+     onclick="showResidentialProjects()"
+     role="button"
+     tabindex="0">
+
+    <i class="fa-solid fa-house"></i>
+
+    <h3>Residential Projects</h3>
+
+    <p>Beautiful and modern home interior solutions.</p>
+
+    <span class="view-project">View Projects →</span>
+
+</div>
+
+        
+<!-- RESIDENTIAL PROJECT GALLERY -->
+
+<section class="residential-gallery" id="residential-gallery">
+
+    <p class="project-subtitle">OUR RESIDENTIAL WORK</p>
+
+    <h2>Residential Interior Projects</h2>
+
+    <p class="project-intro">
+        Explore our beautiful completed residential interior projects.
+    </p>
+
+    <div class="gallery-item">
+        <img src="./image/Residential1.jpg" alt="Residential 1">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential2.jpg" alt="Residential 2">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential3.jpeg" alt="Residential 3">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential4.jpg" alt="Residential 4">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential5.jpeg" alt="Residential 5">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential6.jpeg" alt="Residential 6">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential7.jpeg" alt="Residential 7">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./image/Residential8.jpeg" alt="Residential 8">
+    </div>
+
+</section>
+
+
+        <div class="project-card">
+            <i class="fa-solid fa-building"></i>
+            <h3>Commercial Projects</h3>
+            <p>Professional and elegant commercial spaces.</p>
+        </div>
+
+        <div class="project-card"
+     onclick="showKitchenProjects()"
+     role="button"
+     tabindex="0">
+
+    <i class="fa-solid fa-utensils"></i>
+
+    <h3>Modular Kitchen Projects</h3>
+
+    <p>Beautiful and modern modular kitchen designs.</p>
+
+    <span class="view-project">View Projects →</span>
+</div>
+<section class="residential-gallery" id="kitchen-gallery">
+
+    <p class="project-subtitle">OUR PORTFOLIO</p>
+
+    <h2>Modular Kitchen Projects</h2>
+
+    <p class="project-intro">
+        Explore our beautiful modular kitchen designs.
+    </p>
+
+        <div class="gallery-item">
+            <img src="./image/Kitchen1.jpg"
+                 alt="Modular Kitchen Project 1">
+        </div>
+
+</section>
+
+        <div class="project-card">
+            <i class="fa-solid fa-couch"></i>
+            <h3>Furniture Projects</h3>
+            <p>Custom furniture designed for your space.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+    <p class="contact-subtitle">GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+    <p class="contact-intro">
+        Have a dream space in mind? Let's make it beautiful together.
+        Contact Umiya Interior today.
+    </p>
+
+    <div class="contact-details">
+
+        <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Call Us</h3>
+            <p>+91 93167 17009</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p>Chat with us for enquiries.</p>
+            <a href="https://wa.me/919316717009"
+               target="_blank" class="contact-btn">
+               Message Us
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Our Business</h3>
+            <p>Umiya Interior</p>
+            <p>Established in 2020</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Umiya Interior. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
